@@ -31,6 +31,7 @@ const DESC = {
   'heritage-grand-canal-video-script': '1–2 分钟讲解口播稿：主稿 480 字、四段加长料、7 个分镜与字幕，外加数字口径和读音避坑清单。',
   'essay-supermarket-grandma': '四年级写人习作，铅笔原稿与老师红笔批注并排呈现，反推批改到底在要求什么。',
   'essay-longjing-shrimp': '要求写出制作过程 200 字。原稿、补足 200 字的修改版、逐条修改建议与誊清前四查。',
+  'essay-fried-shrimp': '魏老师红笔已批。15 处改动没加一件新事，全在五个情绪转折点上——附老师漏改的三处「地」和结尾四个候选。',
   'essay-monstera-imitation': '《爬山虎的脚》仿写 1。九处改动她自己做的，动态美靠一张阳台观察小表补出来——附两条我提错又撤回的建议。',
   'sanwen-grade4-computation-drills': '照着入学测试卷丢的那 30 分反着编：位值与小数、巧算、解方程、大数乘法，每题解答都带验算。',
   'sanwen-grade4-math-entry-test': '卷面题目重排 + 10 题分步参考解答，解答可点击展开或收起。',
