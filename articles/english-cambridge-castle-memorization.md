@@ -58,37 +58,41 @@ Cambridge Castle 课文背诵辅助，按「**原文 → 记忆宫殿 → 关键
 
 ### 总起段 · Cambridge Castle
 
-| 提示词 | 对应句子 |
-| --- | --- |
-| Come and … | Come and visit us! |
-| beautiful castle + awesome gardens | Cambridge is a beautiful castle with awesome gardens |
-| popular with … | that are popular with children and adults. |
-| a lot to … | There is a lot to see and do. |
-| Why not put a day … | Why not put a day in your calendar to come and see us? |
+<table class="kw-chain">
+<tr><th>提示词</th><th>对应句子</th></tr>
+<tr><td>Come and …</td><td>Come and visit us!</td></tr>
+<tr><td>beautiful castle + awesome gardens</td><td>Cambridge is a beautiful castle with awesome gardens</td></tr>
+<tr><td>popular with …</td><td>that are popular with children and adults.</td></tr>
+<tr><td>a lot to …</td><td>There is a lot to see and do.</td></tr>
+<tr><td>Why not put a day …</td><td>Why not put a day in your calendar to come and see us?</td></tr>
+</table>
 
 ### Meet our hawk!
 
-| 提示词 | 对应句子 |
-| --- | --- |
-| Daily from … to … | Daily from 12th April to 30th September |
-| pleased to introduce … | We are pleased to introduce Henry the Hawk! |
-| far bigger than … | He is far bigger than the birds in your garden |
-| watch him … + help … | and you can watch him fly and help feed him. |
+<table class="kw-chain">
+<tr><th>提示词</th><th>对应句子</th></tr>
+<tr><td>Daily from … to …</td><td>Daily from 12th April to 30th September</td></tr>
+<tr><td>pleased to introduce …</td><td>We are pleased to introduce Henry the Hawk!</td></tr>
+<tr><td>far bigger than …</td><td>He is far bigger than the birds in your garden</td></tr>
+<tr><td>watch him … + help …</td><td>and you can watch him fly and help feed him.</td></tr>
+</table>
 
 **Henry 表格速记：** 盖住右栏自问自答 —— How old? / What colour? / What food? / What fact?
 
 ### The amazing maze
 
-| 提示词 | 对应句子 |
-| --- | --- |
-| find the middle … | Can you find the middle of the amazing maze? |
-| Bring your … | Bring your mum and dad |
-| get fit + have fun | you can get fit and have fun! |
+<table class="kw-chain">
+<tr><th>提示词</th><th>对应句子</th></tr>
+<tr><td>find the middle …</td><td>Can you find the middle of the amazing maze?</td></tr>
+<tr><td>Bring your …</td><td>Bring your mum and dad</td></tr>
+<tr><td>get fit + have fun</td><td>you can get fit and have fun!</td></tr>
+</table>
 
 ### Delicious fruit!
 
-| 提示词 | 对应句子 |
-| --- | --- |
-| works all year | Our gardener Mr Brown works all year. |
-| busier in … and … | Mr Brown is a bit busier in September and October. |
-| That's when … collect … | That's when you can collect apples and pears from our trees. |
+<table class="kw-chain">
+<tr><th>提示词</th><th>对应句子</th></tr>
+<tr><td>works all year</td><td>Our gardener Mr Brown works all year.</td></tr>
+<tr><td>busier in … and …</td><td>Mr Brown is a bit busier in September and October.</td></tr>
+<tr><td>That's when … collect …</td><td>That's when you can collect apples and pears from our trees.</td></tr>
+</table>

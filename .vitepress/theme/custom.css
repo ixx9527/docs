@@ -251,6 +251,13 @@
   border-bottom: none;
 }
 
+/* 关键词链表格：收窄、小圆角，像一张小卡片 */
+.vp-doc table.kw-chain {
+  width: auto;
+  max-width: 560px;
+  border-radius: 8px;
+}
+
 /* 行内代码 */
 .vp-doc :not(pre) > code {
   background: var(--vp-c-brand-soft);
