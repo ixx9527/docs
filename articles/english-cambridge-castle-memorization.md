@@ -19,12 +19,13 @@ Cambridge Castle 课文背诵辅助，按「**原文 → 记忆宫殿 → 关键
 
 > We are pleased to introduce Henry the Hawk! He is far bigger than the birds in your garden and you can watch him fly and help feed him.
 
-| Henry the Hawk | |
-| --- | --- |
-| Age | 11 years old |
-| Colour | brown body, red-brown tail, yellow feet |
-| Food | mice, rabbits and snakes |
-| Fact | Henry can see very well – in colour. |
+<table class="kw-chain">
+<tr><th>Henry the Hawk</th><th></th></tr>
+<tr><td>Age</td><td>11 years old</td></tr>
+<tr><td>Colour</td><td>brown body, red-brown tail, yellow feet</td></tr>
+<tr><td>Food</td><td>mice, rabbits and snakes</td></tr>
+<tr><td>Fact</td><td>Henry can see very well – in colour.</td></tr>
+</table>
 
 ### The amazing maze
 
@@ -44,10 +45,11 @@ Cambridge Castle 课文背诵辅助，按「**原文 → 记忆宫殿 → 关键
 
 > We are open from January to December. Please book online.
 
-| | Price |
-| --- | --- |
-| Children (aged 4–15) | £19.50 |
-| Adults | £28 |
+<table class="kw-chain">
+<tr><th></th><th>Price</th></tr>
+<tr><td>Children (aged 4–15)</td><td>£19.50</td></tr>
+<tr><td>Adults</td><td>£28</td></tr>
+</table>
 
 ---
 
