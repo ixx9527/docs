@@ -253,9 +253,9 @@
 
 /* 关键词链表格：收窄、小圆角，像一张小卡片 */
 .vp-doc table.kw-chain {
-  width: auto;
-  max-width: 560px;
-  border-radius: 8px;
+  width: auto !important;
+  max-width: 560px !important;
+  border-radius: 8px !important;
 }
 
 /* 行内代码 */
