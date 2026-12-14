@@ -34,6 +34,21 @@ Cambridge Castle 课文背诵辅助，按「**原文 → 记忆宫殿 → 关键
 
 > Our gardener Mr Brown works all year. Mr Brown is a bit busier in September and October. That's when you can collect apples and pears from our trees.
 
+### Sightseeing tours
+
+> Find out about the history of the castle with a sightseeing tour. The castle is more than 500 years old and there's a lot to see. Life was much more difficult when people lived in the castle, and you can see how they lived, where they slept and ate, and what they did for fun.
+>
+> *The tour is very popular, especially in the holidays, so book your tickets before you come.
+
+### Opening times and prices
+
+> We are open from January to December. Please book online.
+
+| | Price |
+| --- | --- |
+| Children (aged 4–15) | £19.50 |
+| Adults | £28 |
+
 ---
 
 ## 二、记忆宫殿
@@ -47,6 +62,10 @@ Cambridge Castle 课文背诵辅助，按「**原文 → 记忆宫殿 → 关键
 **③ 钻迷宫** → 找迷宫中心，带上爸妈，既健身又好玩 → *find the middle … get fit and have fun.*
 
 **④ 果园摘果** → Brown 先生全年干活，九十月最忙，去摘苹果和梨 → *works all year … collect apples and pears.*
+
+**⑤ 听导游讲历史** → 城堡 500 多年历史，看古人怎么生活、睡觉、吃饭、娱乐 → *more than 500 years old … how they lived, where they slept and ate … what they did for fun.* 假期很火，提前订票 → *very popular, especially in the holidays … book your tickets.*
+
+**⑥ 看票价** → 一月到十二月开放，网上订票，儿童 £19.50、成人 £28 → *January to December … book online … £19.50 / £28.*
 
 背的时候按这个顺序回忆，每个场景「挂」一段文字。
 
@@ -96,3 +115,26 @@ Cambridge Castle 课文背诵辅助，按「**原文 → 记忆宫殿 → 关键
 <tr><td>busier in … and …</td><td>Mr Brown is a bit busier in September and October.</td></tr>
 <tr><td>That's when … collect …</td><td>That's when you can collect apples and pears from our trees.</td></tr>
 </table>
+
+### Sightseeing tours
+
+<table class="kw-chain">
+<tr><th>提示词</th><th>对应句子</th></tr>
+<tr><td>Find out about … with a sightseeing tour</td><td>Find out about the history of the castle with a sightseeing tour.</td></tr>
+<tr><td>more than 500 years old + a lot to see</td><td>The castle is more than 500 years old and there's a lot to see.</td></tr>
+<tr><td>Life was much more difficult …</td><td>Life was much more difficult when people lived in the castle,</td></tr>
+<tr><td>how they lived, where they slept and ate</td><td>and you can see how they lived, where they slept and ate,</td></tr>
+<tr><td>what they did for fun</td><td>and what they did for fun.</td></tr>
+<tr><td>very popular, especially in the holidays</td><td>The tour is very popular, especially in the holidays,</td></tr>
+<tr><td>book your tickets … before</td><td>so book your tickets before you come.</td></tr>
+</table>
+
+### Opening times and prices
+
+<table class="kw-chain">
+<tr><th>提示词</th><th>对应句子</th></tr>
+<tr><td>January to December</td><td>We are open from January to December.</td></tr>
+<tr><td>book online</td><td>Please book online.</td></tr>
+</table>
+
+**票价速记：** Children 4–15 → £19.50；Adults → £28。
