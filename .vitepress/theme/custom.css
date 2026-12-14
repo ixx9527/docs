@@ -251,11 +251,26 @@
   border-bottom: none;
 }
 
-/* 关键词链表格：收窄、小圆角，像一张小卡片 */
+/* 关键词链表格：无框线、窄宽，像笔记列表 */
 .vp-doc table.kw-chain {
   width: auto !important;
   max-width: 560px !important;
-  border-radius: 8px !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+.vp-doc table.kw-chain th,
+.vp-doc table.kw-chain td {
+  border: none !important;
+  border-bottom: 1px solid var(--vp-c-divider) !important;
+  padding: 6px 12px !important;
+  background: transparent !important;
+}
+.vp-doc table.kw-chain th {
+  font-weight: 600;
+  color: var(--vp-c-text-2);
+}
+.vp-doc table.kw-chain tbody tr:nth-child(2n) {
+  background: transparent !important;
 }
 
 /* 行内代码 */
