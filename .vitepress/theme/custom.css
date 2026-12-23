@@ -225,7 +225,9 @@
 }
 
 /* 表格：数独长文里密度最高 */
+/* VitePress 默认 display:block 会让 width:100% 失效（块级表不拉伸列），改回 table */
 .vp-doc table {
+  display: table;
   width: 100%;
   border: 1px dashed var(--vp-c-divider);
   border-radius: 12px;
