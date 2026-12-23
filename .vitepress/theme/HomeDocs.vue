@@ -198,6 +198,7 @@ function isOpen(name) {
   font-weight: 600;
   color: var(--vp-c-text-1);
   margin: 0;
+  border-bottom: 2px dashed var(--vp-c-divider);
   letter-spacing: 1px;
 }
 
@@ -209,12 +210,13 @@ function isOpen(name) {
   padding: 14px 0;
   background: none;
   border: 0;
-  border-bottom: 2px dashed var(--vp-c-divider);
   font: inherit;
   color: inherit;
   letter-spacing: inherit;
   text-align: left;
   cursor: pointer;
+  position: relative;
+  z-index: 1;
 }
 
 .home-docs__toggle:focus-visible {
