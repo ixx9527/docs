@@ -231,7 +231,7 @@
   width: 100%;
   border: 1px dashed var(--vp-c-divider);
   border-radius: 12px;
-  overflow: hidden;
+  overflow-x: auto;
 }
 .vp-doc thead th {
   background: var(--vp-c-brand-soft);
