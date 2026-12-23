@@ -198,6 +198,8 @@ function isOpen(name) {
   font-weight: 600;
   color: var(--vp-c-text-1);
   margin: 0;
+  padding-top: 0;
+  border-top: none;
   border-bottom: 2px dashed var(--vp-c-divider);
   letter-spacing: 1px;
 }
