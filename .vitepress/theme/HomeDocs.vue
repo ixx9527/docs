@@ -19,9 +19,12 @@ const ICONS = {
   数独: 'M9 3v2M9 3h6M9 3H3m12 0v2m0-2h6M3 9h2m-2 6h2M3 9v6m0-6h2m0 6H3m18-6h-2m2 0v6m0-6h-2m0 6h2M9 21v-2m0 2h6m-6 0H3m12 0v-2',
   语文: 'M4 5a2 2 0 012-2h5v18H6a2 2 0 01-2-2zm16 0a2 2 0 00-2-2h-5v18h5a2 2 0 002-2zM11 3v18',
   数学: 'M18 4H6l6 8-6 8h12',
+  错题本: 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z',
   综合实践: 'M12 3a9 9 0 100 18 9 9 0 000-18zm3.5 5.5l-2 5-5 2 2-5z',
   技术: 'M12 2a4 4 0 014 4c0 1.1-.9 2-2 2h-4a2 2 0 01-2-2 4 4 0 014-4zM8 8v2a4 4 0 004 4 4 4 0 004-4V8M6 12h12M9 16l-1 4M15 16l1 4M12 14v4',
   游戏: 'M6 12h4m-2-2v4M14 12h4m-2-2v4M3 8a5 5 0 015-5h8a5 5 0 015 5v8a5 5 0 01-5 5H8a5 5 0 01-5-5V8z',
+  英语: 'M3 5h18M3 9h18M3 13h12M3 17h6',
+  日语: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H8l4-4 4 4h-3v4h-2z',
   其它: 'M4 6h16M4 12h16M4 18h10',
 }
 
@@ -195,7 +198,6 @@ function isOpen(name) {
   font-weight: 600;
   color: var(--vp-c-text-1);
   margin: 0;
-  border-bottom: 2px dashed var(--vp-c-divider);
   letter-spacing: 1px;
 }
 
@@ -207,6 +209,7 @@ function isOpen(name) {
   padding: 14px 0;
   background: none;
   border: 0;
+  border-bottom: 2px dashed var(--vp-c-divider);
   font: inherit;
   color: inherit;
   letter-spacing: inherit;
