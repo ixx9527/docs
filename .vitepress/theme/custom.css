@@ -226,6 +226,7 @@
 
 /* 表格：数独长文里密度最高 */
 .vp-doc table {
+  width: 100%;
   border: 1px dashed var(--vp-c-divider);
   border-radius: 12px;
   overflow: hidden;
