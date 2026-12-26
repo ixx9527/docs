@@ -47,6 +47,7 @@ const DESC = {
   'd2-frenzy-barbarian-guide': '双手挥击开荒，24 级解锁狂乱，双武器近战推进地狱。',
   'hl-30-day-walkthrough': '把主线的等级门槛画成一条阶梯：终章只卡 24 级。30 天逐日流程、天赋 36 点顺序与咒语解锁链。',
   'japanese-n3-half-year-plan': '多邻国 105 分、标日初级上册过半起步，26 周三阶段攻 N3：每日模板、分项要点与真题使用纪律。',
+  'english-think-a2-lesson0-feedback': '夏末周五晚与 Ms. Emily（GPT 实时语音）的 Lesson 0 反馈：初评 A2 左右，10 处典型语言问题、五个训练重点与四周安排，下一课荒岛求生。',
 }
 
 function firstHeading(src) {
