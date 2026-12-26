@@ -88,6 +88,7 @@ export default defineConfig({
         text: '英语',
         items: [
           { text: 'A Day out · 背诵卡', link: '/articles/english-cambridge-castle-memorization' },
+          { text: 'Think A2 口语 · Lesson 0 反馈与四周计划', link: '/articles/english-think-a2-lesson0-feedback' },
         ],
       },
       {
@@ -176,6 +177,7 @@ export default defineConfig({
           collapsed: false,
           items: [
             { text: 'A Day out · 背诵卡（Cambridge Castle）', link: '/articles/english-cambridge-castle-memorization' },
+            { text: 'Think A2 口语 · Lesson 0 课堂反馈与四周计划', link: '/articles/english-think-a2-lesson0-feedback' },
           ],
         },
         {
