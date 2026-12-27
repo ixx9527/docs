@@ -50,6 +50,9 @@ const DESC = {
   'hl-30-day-walkthrough': '把主线的等级门槛画成一条阶梯：终章只卡 24 级。30 天逐日流程、天赋 36 点顺序与咒语解锁链。',
   'japanese-n3-half-year-plan': '多邻国 105 分、标日初级上册过半起步，26 周三阶段攻 N3：每日模板、分项要点与真题使用纪律。',
   'english-think-a2-lesson0-feedback': '学生周五晚与 Ms. Emily（GPT 实时语音）的 Lesson 0 反馈：初评 A2 左右，10 处典型语言问题、五个训练重点与四周安排，下一课荒岛求生。',
+  'openlist-megatron-samsung-frame': 'OpenList 挂载夸克网盘暴露 WebDAV，三星画境侧载 Megatron 直接浏览播放；302 直链让视频流量从夸克 CDN 直达电视，不经过 NAS。',
+  'moviepilot-jellyfin-media-library': '在 OpenList 之上加 MoviePilot 只刮削不搬运 + Jellyfin 8097 海报墙：NFO 与字幕落 NAS 本地，视频留网盘，播放走 302 直链。',
+  'jellyfin-tizen-sideloading': '三星 Tizen 电视应用商店没有 Jellyfin：开发者模式 + Apps2Samsung 侧载 .wgt，连上局域网里的 Jellyfin 服务器，海报墙续播全都有。',
 }
 
 function firstHeading(src) {

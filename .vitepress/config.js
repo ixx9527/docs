@@ -79,6 +79,9 @@ export default defineConfig({
           items: [
             { text: 'Programming with Pixels：让 AI 看着 IDE 写代码', link: '/articles/programming-with-pixels-cua-software-engineering' },
             { text: 'CUA-SWE：当 AI 智能体遇上视觉软件工程', link: '/articles/cua-swe-visual-software-engineering' },
+            { text: 'OpenList + Megatron：画境电视播放夸克网盘', link: '/articles/openlist-megatron-samsung-frame' },
+            { text: 'MoviePilot + Jellyfin：网盘影片刮削与海报墙', link: '/articles/moviepilot-jellyfin-media-library' },
+            { text: 'Jellyfin Tizen 侧载指南', link: '/articles/jellyfin-tizen-sideloading' },
           ],
         },
         {
