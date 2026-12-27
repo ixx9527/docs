@@ -32,6 +32,7 @@ export default defineConfig({
           text: '语文',
           collapsed: false,
           items: [
+            { text: '作文：抽血大考验', link: '/articles/essay-blood-draw-test' },
             { text: '作文：我的超市达人——奶奶', link: '/articles/essay-supermarket-grandma' },
             { text: '作文：我和精卫过一天', link: '/articles/essay-jingwei-one-day' },
             { text: '周记：第一次做龙井虾仁', link: '/articles/essay-longjing-shrimp' },
