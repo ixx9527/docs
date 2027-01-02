@@ -37,6 +37,7 @@ export default defineConfig({
             { text: '作文：我的超市达人——奶奶', link: '/articles/essay-supermarket-grandma' },
             { text: '作文：我和精卫过一天', link: '/articles/essay-jingwei-one-day' },
             { text: '作文：给爷爷的一封信', link: '/articles/essay-letter-to-grandpa' },
+            { text: '作文：给奶奶的一封信', link: '/articles/essay-letter-to-grandma' },
             { text: '周记：第一次做龙井虾仁', link: '/articles/essay-longjing-shrimp' },
             { text: '周记：游抚仙湖', link: '/articles/essay-fuxian-lake-fishing' },
             { text: '周记：玩雪', link: '/articles/essay-snow-journal' },
