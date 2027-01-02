@@ -67,6 +67,63 @@
 
 按净汉字口径 400 达标；若老师按含标点（方格）口径，457 超约 57，需再压，见注意事项。
 
+### 思路导图
+
+下面这张图把润色稿按段拆开，分支与正文逐段对应，只画文中有的内容。
+
+<div style="display:block;margin:12px auto;max-width:960px;">
+<svg viewBox="0 0 1200 800" role="img" aria-label="给爷爷的一封信润色稿结构思维导图" style="display:block;width:100%;height:auto;">
+  <text x="600" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="currentColor">《给爷爷的一封信》· 润色稿结构</text>
+  <text x="600" y="68" text-anchor="middle" font-size="13" fill="var(--vp-c-text-2)">400 净汉字 ／ 457 含标点 · 3 段 · 与润色稿逐段对应</text>
+
+  <g fill="none" stroke-width="2.5" stroke-linecap="round">
+    <path d="M730,380 C760,300 760,210 790,170" stroke="#2563eb"/>
+    <path d="M730,420 C760,500 760,560 790,600" stroke="#059669"/>
+    <path d="M470,380 C440,300 440,210 400,170" stroke="#d97706"/>
+    <path d="M470,420 C440,500 440,560 400,600" stroke="#475569"/>
+  </g>
+
+  <g stroke-width="1.5" fill="none" stroke-linecap="round">
+    <g stroke="#2563eb"><path d="M980,170 L990,170 M990,112 L990,216"/><path d="M990,112 L996,112 M990,138 L996,138 M990,164 L996,164 M990,190 L996,190 M990,216 L996,216"/></g>
+    <g stroke="#059669"><path d="M980,600 L990,600 M990,564 L990,642"/><path d="M990,564 L996,564 M990,590 L996,590 M990,616 L996,616 M990,642 L996,642"/></g>
+    <g stroke="#d97706"><path d="M200,170 L190,170 M190,154 L190,180"/><path d="M190,154 L184,154 M190,180 L184,180"/></g>
+    <g stroke="#475569"><path d="M200,600 L190,600 M190,579 L190,631"/><path d="M190,579 L184,579 M190,605 L184,605 M190,631 L184,631"/></g>
+  </g>
+
+  <rect x="470" y="350" width="260" height="100" rx="20" fill="#1f2937"/>
+  <text x="600" y="392" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">给爷爷的一封信</text>
+  <text x="600" y="420" text-anchor="middle" font-size="13" fill="#d1d5db">段1 学校 → 段2 伦敦眼 → 段3 祝福</text>
+
+  <g font-size="16" font-weight="700" fill="#fff" text-anchor="middle">
+    <rect x="790" y="148" width="190" height="44" rx="12" fill="#2563eb"/><text x="885" y="176">段1 · 学校生活 <tspan font-size="11" fill="#dbeafe">235字</tspan></text>
+    <rect x="790" y="578" width="190" height="44" rx="12" fill="#059669"/><text x="885" y="606">段2 · 聚焦伦敦眼 <tspan font-size="11" fill="#d1fae5">130字</tspan></text>
+    <rect x="200" y="148" width="200" height="44" rx="12" fill="#d97706"/><text x="300" y="176">段3 · 电话亭祝福 <tspan font-size="11" fill="#fef3c7">35字</tspan></text>
+    <rect x="200" y="578" width="200" height="44" rx="12" fill="#475569"/><text x="300" y="606">格式 · 称呼祝署名</text>
+  </g>
+
+  <g font-size="12.5" fill="currentColor">
+    <g text-anchor="start">
+      <text x="1000" y="116">好消息 · 研学十一天</text>
+      <text x="1000" y="142">宿舍 · 桌游 · 烘焙之夜</text>
+      <text x="1000" y="168">语=英文 · 英=法语</text>
+      <text x="1000" y="194">问① · 语文课教作文</text>
+      <text x="1000" y="220">想选马术 · 试戏剧</text>
+      <text x="1000" y="568">牛津·大英·威斯敏斯特带过</text>
+      <text x="1000" y="594">脸贴玻璃数巴士·像火柴盒</text>
+      <text x="1000" y="620">最高处找泰晤士河</text>
+      <text x="1000" y="646">问爷爷 · 人小得像蚂蚁</text>
+    </g>
+    <g text-anchor="end">
+      <text x="184" y="158">想看红色电话亭</text>
+      <text x="184" y="184">亭里提前祝春节</text>
+      <text x="184" y="583">称呼顶格＋冒号</text>
+      <text x="184" y="609">祝 · 身体健康天天开心</text>
+      <text x="184" y="635">署名 · 夏末＋日期</text>
+    </g>
+  </g>
+</svg>
+</div>
+
 ---
 
 ## 三、修改建议
